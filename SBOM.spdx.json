@@ -1,0 +1,46 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "veygrit-address-adapter-gh-0.1.0",
+  "documentNamespace": "https://github.com/veygrit-sys/address-adapter-gh/sbom/0.1.0",
+  "creationInfo": {
+    "created": "2026-08-06T00:00:00Z",
+    "creators": ["Organization: Veygrit contributors"]
+  },
+  "packages": [
+    {
+      "name": "@veygrit/address-adapter-gh",
+      "SPDXID": "SPDXRef-Package",
+      "versionInfo": "0.1.0",
+      "downloadLocation": "https://github.com/veygrit-sys/address-adapter-gh",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "Copyright (c) 2026 Veygrit contributors",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40veygrit/address-adapter-gh@0.1.0"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-Package"
+    }
+  ],
+  "annotations": [
+    {
+      "annotationType": "OTHER",
+      "annotator": "Organization: Veygrit contributors",
+      "annotationDate": "2026-08-06T00:00:00Z",
+      "comment": "No runtime dependencies or third-party data are bundled. Optional HDX CC BY 3.0 IGO and GeoNames CC BY 4.0 inputs remain separate. GhanaPostGPS content and responses are not bundled."
+    }
+  ]
+}
+

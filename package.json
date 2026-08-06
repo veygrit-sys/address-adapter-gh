@@ -1,0 +1,21 @@
+{
+  "name": "@veygrit/address-adapter-gh",
+  "version": "0.1.0",
+  "description": "Evidence-bounded Ghana address candidate adapter",
+  "type": "module",
+  "exports": "./src/index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "address",
+    "ghana",
+    "digital-address",
+    "locality"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
+

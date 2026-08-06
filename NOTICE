@@ -1,0 +1,19 @@
+Veygrit Ghana address candidate adapter
+
+The software is MIT licensed. No third-party source rows, district-code lists,
+digital addresses, coordinates, polygons, address points, personal addresses,
+recipient details, or user inputs are bundled.
+
+Optional administrative data is obtained separately from the Ghana Common
+Operational Dataset on HDX under Creative Commons Attribution 3.0 IGO. Credit:
+Ghana Statistical Service (GSS) and HDX/OCHA.
+
+Optional locality data is obtained separately from GeoNames under Creative
+Commons Attribution 4.0. Credit: GeoNames, https://www.geonames.org/.
+
+GhanaPostGPS pages are cited only as official format references. GhanaPostGPS
+terms reserve copyright and restrict app use; no code directory, generated
+address, result, coordinate, or API response is copied. This project is
+independent and is not endorsed by Ghana Post, GhanaPostGPS, GSS, HDX, OCHA,
+or GeoNames.
+
